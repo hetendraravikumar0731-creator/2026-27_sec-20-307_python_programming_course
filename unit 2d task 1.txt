@@ -1,0 +1,14 @@
+s = input("Enter the string: ")
+s1 = input("Enter first string: ")
+s2 = input("Enter second string: ")
+
+# Concatenation (joining strings with a space)
+print("Concatenation:", s1 + " " + s2)
+
+# Repetition (repeating the string 3 times)
+print("Repetition:", s * 3)
+
+# Slicing (extracting parts of the string)
+print(s[:3])    # First 3 characters
+print(s[-3:])   # Last 3 characters
+print(s[1:5])   # Characters from index 1 to 4

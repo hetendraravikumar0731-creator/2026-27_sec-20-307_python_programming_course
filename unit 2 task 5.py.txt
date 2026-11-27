@@ -1,0 +1,10 @@
+x = int(input("Enter first number: "))
+y = int(input("Enter second number: "))
+z = int(input("Enter third number: "))
+
+if x >= y and x >= z:
+    print(f"Largest: {x}")
+elif y >= x and y >= z:
+    print(f"Largest: {y}")
+else:
+    print(f"Largest: {z}")

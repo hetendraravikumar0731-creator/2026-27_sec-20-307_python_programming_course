@@ -1,0 +1,11 @@
+s = input("Enter the string: ")
+frequency = {}
+
+for ch in s:
+    if ch in frequency:
+        frequency[ch] += 1   # Use square brackets and += 1 to increment
+    else:
+        frequency[ch] = 1    # Use square brackets to assign initial count
+
+for ch, count in frequency.items():  # Add a dot before items()
+    print(ch, ":", count)

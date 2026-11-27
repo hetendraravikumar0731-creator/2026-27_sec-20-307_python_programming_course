@@ -1,0 +1,7 @@
+rows = int(input("enter the number rows: "))
+symbol = input("enter symbol to print : ")
+
+for r in range(1, rows + 1):
+    for c in range(1, r + 1):
+        print("*", end=" ")
+    print()
